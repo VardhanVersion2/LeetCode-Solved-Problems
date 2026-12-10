@@ -109,6 +109,7 @@ BELOW IS THE COMPLETE PROGRESS I HAVE DONE IN LEETCODE.
 | [0977-squares-of-a-sorted-array](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/0977-squares-of-a-sorted-array) |
 | [0999-available-captures-for-rook](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/0999-available-captures-for-rook) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/1005-maximize-sum-of-array-after-k-negations) |
+| [1030-matrix-cells-in-distance-order](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/1030-matrix-cells-in-distance-order) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1386-cinema-seat-allocation](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/1386-cinema-seat-allocation) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/1431-kids-with-the-greatest-number-of-candies) |
@@ -147,6 +148,7 @@ BELOW IS THE COMPLETE PROGRESS I HAVE DONE IN LEETCODE.
 | [0969-pancake-sorting](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/0969-pancake-sorting) |
 | [0977-squares-of-a-sorted-array](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/0977-squares-of-a-sorted-array) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/1005-maximize-sum-of-array-after-k-negations) |
+| [1030-matrix-cells-in-distance-order](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/1030-matrix-cells-in-distance-order) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/1305-all-elements-in-two-binary-search-trees) |
 | [1833-maximum-ice-cream-bars](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/1833-maximum-ice-cream-bars) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/1877-minimize-maximum-pair-sum-in-array) |
@@ -360,6 +362,7 @@ BELOW IS THE COMPLETE PROGRESS I HAVE DONE IN LEETCODE.
 | [0070-climbing-stairs](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/0096-unique-binary-search-trees) |
 | [0523-continuous-subarray-sum](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/0523-continuous-subarray-sum) |
+| [1030-matrix-cells-in-distance-order](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/1030-matrix-cells-in-distance-order) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1563-stone-game-v](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/1563-stone-game-v) |
 | [2029-stone-game-ix](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/2029-stone-game-ix) |
@@ -406,6 +409,7 @@ BELOW IS THE COMPLETE PROGRESS I HAVE DONE IN LEETCODE.
 |  |
 | ------- |
 | [0999-available-captures-for-rook](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/0999-available-captures-for-rook) |
+| [1030-matrix-cells-in-distance-order](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/1030-matrix-cells-in-distance-order) |
 | [1672-richest-customer-wealth](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/1672-richest-customer-wealth) |
 ## Combinatorics
 |  |
@@ -423,4 +427,8 @@ BELOW IS THE COMPLETE PROGRESS I HAVE DONE IN LEETCODE.
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/0014-longest-common-prefix) |
+## Geometry
+|  |
+| ------- |
+| [1030-matrix-cells-in-distance-order](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/1030-matrix-cells-in-distance-order) |
 <!---LeetCode Topics End-->
