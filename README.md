@@ -107,6 +107,7 @@ BELOW IS THE COMPLETE PROGRESS I HAVE DONE IN LEETCODE.
 | [0881-boats-to-save-people](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/0881-boats-to-save-people) |
 | [0969-pancake-sorting](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/0969-pancake-sorting) |
 | [0977-squares-of-a-sorted-array](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/0977-squares-of-a-sorted-array) |
+| [0999-available-captures-for-rook](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/0999-available-captures-for-rook) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1386-cinema-seat-allocation](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/1386-cinema-seat-allocation) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/1431-kids-with-the-greatest-number-of-candies) |
@@ -343,6 +344,7 @@ BELOW IS THE COMPLETE PROGRESS I HAVE DONE IN LEETCODE.
 ## Simulation
 |  |
 | ------- |
+| [0999-available-captures-for-rook](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/0999-available-captures-for-rook) |
 | [1920-build-array-from-permutation](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/1929-concatenation-of-array) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/2161-partition-array-according-to-given-pivot) |
@@ -400,6 +402,7 @@ BELOW IS THE COMPLETE PROGRESS I HAVE DONE IN LEETCODE.
 ## Matrix
 |  |
 | ------- |
+| [0999-available-captures-for-rook](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/0999-available-captures-for-rook) |
 | [1672-richest-customer-wealth](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/1672-richest-customer-wealth) |
 ## Combinatorics
 |  |
