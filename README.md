@@ -201,6 +201,7 @@ BELOW IS THE COMPLETE PROGRESS I HAVE DONE IN LEETCODE.
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0222-count-complete-tree-nodes](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/0222-count-complete-tree-nodes) |
+| [0278-first-bad-version](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/0349-intersection-of-two-arrays) |
 | [0704-binary-search](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/0852-peak-index-in-a-mountain-array) |
@@ -433,4 +434,8 @@ BELOW IS THE COMPLETE PROGRESS I HAVE DONE IN LEETCODE.
 |  |
 | ------- |
 | [1030-matrix-cells-in-distance-order](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/1030-matrix-cells-in-distance-order) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
