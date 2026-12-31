@@ -267,6 +267,7 @@ BELOW IS THE COMPLETE PROGRESS I HAVE DONE IN LEETCODE.
 | [0014-longest-common-prefix](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/0020-valid-parentheses) |
 | [0072-edit-distance](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/0072-edit-distance) |
+| [0771-jewels-and-stones](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/0771-jewels-and-stones) |
 | [3884-first-matching-character-from-both-ends](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
 |  |
@@ -290,6 +291,7 @@ BELOW IS THE COMPLETE PROGRESS I HAVE DONE IN LEETCODE.
 | [0496-next-greater-element-i](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/0496-next-greater-element-i) |
 | [0523-continuous-subarray-sum](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/0560-subarray-sum-equals-k) |
+| [0771-jewels-and-stones](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/0771-jewels-and-stones) |
 | [1386-cinema-seat-allocation](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/1386-cinema-seat-allocation) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/3471-find-the-largest-almost-missing-integer) |
 ## Prefix Sum
