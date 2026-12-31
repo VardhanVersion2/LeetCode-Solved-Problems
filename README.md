@@ -124,6 +124,7 @@ BELOW IS THE COMPLETE PROGRESS I HAVE DONE IN LEETCODE.
 | [1929-concatenation-of-array](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/1929-concatenation-of-array) |
 | [2029-stone-game-ix](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/2029-stone-game-ix) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/2161-partition-array-according-to-given-pivot) |
+| [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/3471-find-the-largest-almost-missing-integer) |
 ## Greedy
@@ -293,6 +294,7 @@ BELOW IS THE COMPLETE PROGRESS I HAVE DONE IN LEETCODE.
 | [0560-subarray-sum-equals-k](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/0560-subarray-sum-equals-k) |
 | [0771-jewels-and-stones](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/0771-jewels-and-stones) |
 | [1386-cinema-seat-allocation](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/1386-cinema-seat-allocation) |
+| [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/3471-find-the-largest-almost-missing-integer) |
 ## Prefix Sum
 |  |
@@ -432,6 +434,7 @@ BELOW IS THE COMPLETE PROGRESS I HAVE DONE IN LEETCODE.
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/0003-longest-substring-without-repeating-characters) |
+| [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Ternary Search
 |  |
 | ------- |
