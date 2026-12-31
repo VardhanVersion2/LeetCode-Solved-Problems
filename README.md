@@ -324,6 +324,7 @@ BELOW IS THE COMPLETE PROGRESS I HAVE DONE IN LEETCODE.
 |  |
 | ------- |
 | [0310-minimum-height-trees](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/0310-minimum-height-trees) |
+| [1791-find-center-of-star-graph](https://github.com/VardhanVersion2/LeetCode-Solved-Problems/tree/master/1791-find-center-of-star-graph) |
 ## Topological Sort
 |  |
 | ------- |
